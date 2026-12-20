@@ -192,13 +192,13 @@ nav .selection:nth-of-type(4) img {
     background-color: rgb(255, 255, 159);
 }
 
-@media screen and (max-width: 1000px) {
+@media screen and (max-width: 1300px){
     header p {
-        font-size: 1rem;
+        font-size: 2rem;
     }
 
     main {
-        grid-template-columns: repeat(1, 1fr);
+        grid-template-columns: repeat(2, 1fr);
         gap: 10px;
     }
 
@@ -207,13 +207,13 @@ nav .selection:nth-of-type(4) img {
     }
 
     nav .selection {
-        width: 50px;
-        height: 65px;
+        width: 100px;
+        min-height: 130px;
         font-size: 0.15rem;
     }
 
-    nav .selection p {
-        font-size: 0.55rem;
+    .selection p {
+        font-size: 0.75rem;
     }
 
     nav .selection img {
@@ -223,12 +223,12 @@ nav .selection:nth-of-type(4) img {
     }
 
     aside .description p {
-        font-size: 0.8rem;
+        font-size: 1.5rem;
         padding: 5px;
     }
 
     aside .checkoutButton {
-        font-size: 0.5rem;
+        font-size: 0.7rem;
     }
 }
 
