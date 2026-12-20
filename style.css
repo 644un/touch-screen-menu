@@ -18,8 +18,8 @@ body {
     ;
     grid-template-columns: 2fr 1fr;
     grid-template-rows: 20vh 20vh 30vh 19vh;
-    width: 40vw;
-    max-height: 100vh;
+    max-width: 40vw;
+    min-height: 100vh;
     gap: 20px;
     padding: 10px;
     background-color: white;
@@ -111,7 +111,7 @@ aside .description>p {
     border: 1px solid black;
     color: rgb(0, 0, 0);
     font-size: 1.5rem;
-    width: 30%;
+    max-width: 100%;
     height: 50%;
     border-radius: 5px;
     outline: none;
@@ -132,6 +132,7 @@ aside .description>p {
 
 aside .description p {
     flex: 1;
+    max-width: 100%;
 }
 
 .selection {
@@ -223,6 +224,7 @@ nav .selection:nth-of-type(4) img {
 
     aside .description p {
         font-size: 0.8rem;
+        padding: 5px;
     }
 
     aside .checkoutButton {
@@ -265,6 +267,6 @@ nav .selection:nth-of-type(4) img {
     }
 
     aside .checkoutButton {
-        font-size: 0.4rem;
+        font-size: 0.3rem;
     }
 }
