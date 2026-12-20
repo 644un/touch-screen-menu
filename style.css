@@ -217,3 +217,42 @@ nav .selection:nth-of-type(1) img {
         font-size: 0.5rem;
     }
 }
+
+@media screen and (max-width: 500px) {
+    header p {
+        font-size: 1rem;
+    }
+
+    main {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 10px;
+    }
+
+    .selection {
+        margin: 5px auto;
+    }
+
+    nav .selection {
+        width: 50px;
+        height: 65px;
+        font-size: 0.15rem;
+    }
+
+    nav .selection p {
+        font-size: 0.55rem;
+    }
+
+    nav .selection img {
+        padding: 5px;
+        width: 50%;
+        max-height: 50%;
+    }
+
+    aside .description p {
+        font-size: 0.65rem;
+    }
+
+    aside .checkoutButton {
+        font-size: 0.2rem;
+    }
+}
