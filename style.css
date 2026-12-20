@@ -1,0 +1,258 @@
+html {
+    background-color: black;
+    font-family: sans-serif;
+    font-size: 18px;
+}
+
+body {
+    margin: 0;
+}
+
+.frame {
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "content nav"
+        "content nav"
+        "aside aside"
+    ;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 20vh 20vh 30vh 19vh;
+    width: 40vw;
+    max-height: 100vh;
+    gap: 20px;
+    padding: 10px;
+    background-color: white;
+    margin: 0 auto;
+}
+
+header {
+    background-color: rgb(236, 235, 219);
+    border: 1px solid black;
+    grid-area: header;
+    font-size: 2.5rem;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    border-radius: 5px;
+}
+
+header p {
+    flex: 1;
+}
+
+header img {
+    max-width: 50%;
+}
+
+main {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(3, 1fr);
+    background-color: rgb(236, 235, 219);
+    border: 1px solid black;
+    grid-area: content;
+    overflow-y: auto;
+    scrollbar-width: none;
+    border-radius: 5px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-flow: column nowrap;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(236, 235, 219);
+    border: 1px solid black;
+    grid-area: nav;
+    overflow-y: auto;
+    scrollbar-width: none;
+    border-radius: 5px;
+}
+
+aside {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: rgb(236, 235, 219);
+    border: 1px solid black;
+    grid-area: aside;
+    border-radius: 5px;
+}
+
+aside .description {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1.5rem;
+    background-color: grey;
+    border-radius: 5px;
+    width: 50%;
+    height: 80%;
+}
+
+aside .description>p {
+    border-radius: 3px;
+    padding: 10px;
+    margin: 0 auto;
+}
+
+.description p:nth-of-type(1) {
+    border-bottom: 1px solid black;
+    border-radius: 0;
+}
+
+.checkoutButton {
+    display: grid;
+    place-items: center;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid black;
+    color: rgb(0, 0, 0);
+    font-size: 1.5rem;
+    width: 30%;
+    height: 50%;
+    border-radius: 5px;
+    outline: none;
+}
+
+.checkoutButton:active {
+    transform: scale(0.95);
+    background-color: rgb(255, 255, 159);
+}
+
+aside .description p {
+    flex: 1;
+}
+
+.selection {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100px;
+    max-height: 130px;
+    margin: 10px;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    border-radius: 5px;
+}
+
+.selection img {
+    padding: 5px;
+    width: 70%;
+    max-height: 50%;
+}
+
+nav .selection:nth-of-type(3) img {
+    width: 50%;
+}
+
+nav .selection:nth-of-type(1) img {
+    width: 100%;
+}
+
+.selection p {
+    font-size: 0.7rem;
+}
+
+.selection:visited {
+    text-decoration: none;
+}
+
+.selection:focus {
+    text-decoration: none;
+    outline: none;
+    background-color: rgb(255, 255, 159);
+}
+
+.selection:hover {
+    text-decoration: none;
+    background-color: rgb(255, 255, 159);
+}
+
+.selection:active {
+    transform: scale(0.95);
+    background-color: rgb(255, 255, 159);
+}
+
+@media screen and (max-width: 1000px) {
+    header p {
+        font-size: 1rem;
+    }
+
+    main {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 10px;
+    }
+
+    .selection {
+        margin: 5px auto;
+    }
+
+    nav .selection {
+        width: 50px;
+        height: 65px;
+        font-size: 0.15rem;
+    }
+
+    nav .selection p {
+        font-size: 0.55rem;
+    }
+
+    nav .selection img {
+        padding: 5px;
+        width: 70%;
+        max-height: 50%;
+    }
+
+    aside .description p {
+        font-size: 0.8rem;
+    }
+
+    aside .checkoutButton {
+        font-size: 0.5rem;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    header p {
+        font-size: 1rem;
+    }
+
+    main {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 10px;
+    }
+
+    .selection {
+        margin: 5px auto;
+    }
+
+    nav .selection {
+        width: 50px;
+        height: 65px;
+        font-size: 0.15rem;
+    }
+
+    nav .selection p {
+        font-size: 0.55rem;
+    }
+
+    nav .selection img {
+        padding: 5px;
+        width: 50%;
+        max-height: 50%;
+    }
+
+    aside .description p {
+        font-size: 0.65rem;
+    }
+
+    aside .checkoutButton {
+        font-size: 0.4rem;
+    }
+}
